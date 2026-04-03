@@ -1,0 +1,42 @@
+body {
+    background: #0a0a0a;
+    color: #fff;
+    font-family: Arial;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #00ff88;
+}
+
+video {
+    width: 300px;
+    border: 2px solid #00ff88;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: #00ff88;
+    color: #000;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00cc66;
+}
+
+#status {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+#battery, #location {
+    margin-top: 10px;
+    color: #00ff88;
+}
